@@ -1,4 +1,4 @@
-# SOEN341_TEAMPROJECT Meeting 1
+# SOEN341_TEAMPROJECT Meeting 2
 
 Discussed: 
 * server hosting: remote server or one of the team
