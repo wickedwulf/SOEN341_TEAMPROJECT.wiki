@@ -1,0 +1,1 @@
+A lot of discussion about fixing front end layout (search bar and moving the logo)
