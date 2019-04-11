@@ -6,9 +6,8 @@ Testing the function of the tweet feature in the navigation bar, if the user doe
 |TC-11    	|Kimchheng heng |29-Mar-2019 	|Passed          |
 
 ***
-
-|ID        |   Given                   |    When                                   |     Then                               |
-|----------|---------------------------|-------------------------------------------|------------------------------------|
-|TC-01     |User login Using Post Tweet    |User Post the content                      |Click Post, success                     |
-|TC-02     |User login Using Post Tweet    |User does not have content                 |Click Post, Not success                 |
-|TC-03     |User login Using Post Tweet      |User Post the content, not encrypted key when click encrypt content  |Click Post, success but only emoji      |
+|ID 	|GIVEN 	|TRIGGER 	|Expected Results 	|Actual Results 	|STATE|
+|-------|-------|---------------|-----------------------|-----------------------|-----|
+|TC11.01|User login and want to use Post Tweet |Click on the Tweet Button on the navigation bar|The toggle allows users to enter content or encrypted the content, if User does not enter the content|User cannot post the tweet|Pass|
+|TC11.01|User login and want to use Post Tweet |Click on the Tweet Button on the navigation bar|The toggle allows users to enter content or encrypted the content, if User enters the content, click the encrypted content does not enter the key|User can post the tweet but other users see their content is emoji only|Pass|
+|TC11.01|User login and want to use Post Tweet |Click on the Tweet Button on the navigation bar|The toggle allows users to enter content or encrypted the content. If User enter the content and not click the encrypted |User can post and see their content in the latest tweet and profile|Pass|
