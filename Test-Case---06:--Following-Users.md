@@ -1,5 +1,5 @@
 ### Description: 
-Testing the functionality of the view toggle button in the top middle of the user home page, right beneath the navigation bar. When the user is in the "Latest Tweets" view, the site should display the latest tweets of the entire server, and,if the user clicks the toggle button, the site should change to the "Following" view where it displays only the tweets posted by users who are followed by the current user. And vice versa.
+Testing the functionality of the following users. When a user sees a post from another user, by clicking the "Follow" icon should be able to follow the owner of the post. And if the owner of the post has already been followed by the current user, clicking the "Unfollow" icon in the post should be able to unfollow the owner of the post.
 
 | Test Case ID  |Tester's Name| Date Tested |Test Case State|
 | :-----------: |:----------: |:----------: |:-------------:|
