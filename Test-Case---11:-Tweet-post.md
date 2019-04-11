@@ -8,7 +8,7 @@ Testing the function of the tweet feature in the navigation bar, if the user doe
 ***
 
 |ID        |   Given                   |    When                                   |     Then                               |
-|----------|---------------------------|-------------------------------------------|----------------------------------------|
-|TC-01     |Post Tweet                 |User Post the content                      |Click Post, success                     |
-|TC-02     |Post Tweet                 |User does not have content                 |Click Post, Not success                 |
-|TC-03     |Post Tweet                 |User Post the content, not encrypted key when click encrypt content  |Click Post, success but only emoji      |
+|----------|---------------------------|-------------------------------------------|------------------------------------|
+|TC-01     |User login Using Post Tweet    |User Post the content                      |Click Post, success                     |
+|TC-02     |User login Using Post Tweet    |User does not have content                 |Click Post, Not success                 |
+|TC-03     |User login Using Post Tweet      |User Post the content, not encrypted key when click encrypt content  |Click Post, success but only emoji      |
