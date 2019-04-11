@@ -3,7 +3,7 @@ Testing the functionality of the view toggle button in the top middle of the use
 
 | Test Case ID  |Tester's Name| Date Tested |Test Case State|
 | :-----------: |:----------: |:----------: |:-------------:|
-| TC-10         |William Cui  | 29-Mar-2019 |   Passed      |
+| TC-10         |William Cui  | 27-Mar-2019 |   Passed      |
 
 ***
 
