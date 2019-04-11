@@ -12,5 +12,5 @@ Testing the functionality of the search, in the top right of the navigation bar.
 
 |ID 	|GIVEN 	|TRIGGER 	|Expected Results 	|Actual Results 	|STATE|
 |-------|-------|---------------|-----------------------|-----------------------|-----|
-|TC-11.1|User login and Using Search|Clicking search button with userID type in the textbox|Show the user information whom match the userID type in textbox|	As expected 	|Passed|
+|TC-12.1|User login and Using Search|Clicking search button with userID type in the textbox|Show the user information whom match the userID type in textbox|	As expected 	|Passed|
 |TC-12.2|User login and Using Search|Clicking search button with userID or userID not start with @|Display User Not Found| 	As expected 	|Passed|
