@@ -6,12 +6,12 @@ Testing the styling of the index page, there is animation as the background of t
 
 |Test Case ID 	|Tester's Name 	|Date Tested 	|Test Case State|
 |---------------|---------------|---------------|---------------|
-|TC-12          |Kimchheng heng |29-Mar-2019    |	Passed  |
+|TC-03          |Kimchheng heng |29-Mar-2019    |	Passed  |
 
 ***
 
 |ID 	|GIVEN 	|TRIGGER 	|Expected Results 	|Actual Results 	|STATE|
 |-------|-------|---------------|-----------------------|-----------------------|-----|
-|TC-13.1|User on the website |Visit the website and not login |The animation of leaves falling background repeated unlimited |	As expected 	|Passed|
-|TC-13.2|User on the website and want to login|Click the SOEN341TeamProject image|The Toggle which allows the user to fill the Username and password to login| 	As expected 	|Passed|
-|TC-13.2|User on the website and want to signup|Click the SOEN341TeamProject image|The Toggle which allows the user to create an account by clicking "Create an account", it will directed to sign up page| 	As expected 	|Passed|
+|TC-03.1|User on the website |Visit the website and not login |The animation of leaves falling background repeated unlimited |	As expected 	|Passed|
+|TC-03.2|User on the website and want to login|Click the SOEN341TeamProject image|The Toggle which allows the user to fill the Username and password to login| 	As expected 	|Passed|
+|TC-03.2|User on the website and want to signup|Click the SOEN341TeamProject image|The Toggle which allows the user to create an account by clicking "Create an account", it will directed to sign up page| 	As expected 	|Passed|
