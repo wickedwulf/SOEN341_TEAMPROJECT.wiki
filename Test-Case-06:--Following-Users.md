@@ -1,5 +1,5 @@
 ### Description: 
-Testing the functionality of the following users. When a user sees a post from another user, by clicking the "Follow" icon should be able to follow the owner of the post. And if the owner of the post has already been followed by the current user, clicking the "Unfollow" icon in the post should be able to unfollow the owner of the post.
+Testing the functionality of following users. When a user sees a post from another user, by clicking the "Follow" icon should be able to follow the owner of the post. And if the owner of the post has already been followed by the current user, clicking the "Unfollow" icon in the post should be able to unfollow the owner of the post.
 
 | Test Case ID  |Tester's Name| Date Tested |Test Case State|
 | :-----------: |:----------: |:----------: |:-------------:|
